@@ -57,6 +57,13 @@ def mejor_nombre(nombres):
     no_upper = [n for n in nombres if n != n.upper()]
     return sorted(no_upper or list(nombres))[0]
 
+# Totales oficiales por depto y opción (scripts/import-totales-oficiales.py). La vista por
+# departamento los usa en vez de Σ zonas; la vista por zona sigue mostrando lo que se pudo ubicar.
+_OFICIAL_PATH = 'data/oficial/totales-departamento.json'
+_OF = json.load(open(_OFICIAL_PATH, encoding='utf-8')) if os.path.exists(_OFICIAL_PATH) else {}
+OFICIAL, OFICIAL_NOMBRES = _OF.get('elecciones', {}), _OF.get('nombres', {})
+sin_ubicar = defaultdict(int)
+
 def agregar_eleccion(eleccion, id2label):
     base = f'{DATA}/{eleccion}'
     # SOLO los 19 deptos reales (excluye _nacional y cualquier carpeta no-depto, evita auto-sumarse al re-correr).
@@ -133,6 +140,16 @@ def agregar_eleccion(eleccion, id2label):
         assert chk == por_opcion, f'{eleccion}/{d}: reconciliación intra-depto falló'
         if not por_opcion:
             continue
+        # Totales oficiales del depto (incluyen observados y circuitos sin ubicar, que las zonas no
+        # tienen). GATE (3): ninguna opción puede sumar en zonas más que el oficial (sería doble-suma).
+        oficial = OFICIAL.get(eleccion, {}).get(d)
+        if oficial:
+            for k, val in por_opcion.items():
+                assert val <= oficial.get(k, 0), (
+                    f'{eleccion}/{d}: {k} suma {val:,} en zonas > oficial {oficial.get(k, 0):,}')
+            sin_ubicar[eleccion] += sum(oficial.values()) - sum(por_opcion.values())
+            por_opcion = defaultdict(int, oficial)
+            validos = sum(oficial.values())
         ganador = max(por_opcion.items(), key=lambda kv: kv[1])[0]
         zonas_nac.append({
             'geoId': label,
@@ -172,6 +189,10 @@ def agregar_eleccion(eleccion, id2label):
         'eleccionId': eleccion, 'departamento': '_nacional', 'nivel': 'departamento',
         'escrutinio': 'definitivo', 'tipo': tipo, 'zonas': zonas_nac,
     }
+    # Opciones que solo trae el total oficial (lema sin zonas ubicadas): nombre de la Corte.
+    for k in nac_por_opcion:
+        if k not in nombres_por_id:
+            nombres_por_id[k].add(OFICIAL_NOMBRES.get(eleccion, {}).get(k, k))
     opciones_nac = {'opciones': [{'opcionId': k, 'nombre': mejor_nombre(nombres_por_id[k])}
                                  for k in sorted(nombres_por_id)]}
     if pregunta:
@@ -207,7 +228,8 @@ def agregar_eleccion(eleccion, id2label):
 
     tot_validos = sum(z['validos'] for z in zonas_nac)
     top = sorted(nac_por_opcion.items(), key=lambda kv: -kv[1])[:3]
-    print(f'  {eleccion}: {len(zonas_nac)} deptos, válidos={tot_validos:,}, opciones={len(nombres_por_id)}{ancla_txt}')
+    print(f'  {eleccion}: {len(zonas_nac)} deptos, válidos={tot_validos:,}, opciones={len(nombres_por_id)}{ancla_txt}'
+          + (f'  oficial: +{sin_ubicar[eleccion]:,} sin ubicar en zonas' if eleccion in OFICIAL else '  (sin total oficial: Σ zonas)'))
     print(f'      top nacional: ' + ', '.join(f'{nombres_por_id[k] and mejor_nombre(nombres_por_id[k])}={v:,}' for k, v in top))
 
 def main():
