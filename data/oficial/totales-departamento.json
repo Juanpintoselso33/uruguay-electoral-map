@@ -1,5 +1,5 @@
 {
- "_fuente": "Corte Electoral, escrutinio definitivo, vía datos-uy (corte.elecciones.votos_lema y corte.elecciones.totales), commit da8ac38, importado 2026-12-14",
+ "_fuente": "Corte Electoral, escrutinio definitivo, vía datos-uy (corte.elecciones.votos_lema y corte.elecciones.totales), commit 54845fb, importado 2026-12-14",
  "elecciones": {
   "balotaje-2009": {
    "artigas": {
@@ -810,6 +810,155 @@
     "colorado": 985,
     "frente-amplio": 7053,
     "nacional": 26672
+   }
+  },
+  "internas-2009": {
+   "artigas": {
+    "asamblea-popular": 12,
+    "colorado": 5358,
+    "frente-amplio": 7039,
+    "independiente": 39,
+    "nacional": 13639
+   },
+   "canelones": {
+    "asamblea-popular": 651,
+    "colorado": 13853,
+    "comuna": 39,
+    "cuatro-puntos-cardinales": 57,
+    "de-los-trabajadores": 74,
+    "frente-amplio": 63227,
+    "independiente": 582,
+    "nacional": 68862
+   },
+   "cerro_largo": {
+    "asamblea-popular": 48,
+    "colorado": 2280,
+    "frente-amplio": 8084,
+    "independiente": 57,
+    "nacional": 22349
+   },
+   "colonia": {
+    "asamblea-popular": 45,
+    "colorado": 7361,
+    "frente-amplio": 13682,
+    "independiente": 238,
+    "nacional": 27962
+   },
+   "durazno": {
+    "asamblea-popular": 39,
+    "colorado": 3133,
+    "frente-amplio": 5263,
+    "independiente": 107,
+    "nacional": 14315
+   },
+   "flores": {
+    "asamblea-popular": 4,
+    "colorado": 1350,
+    "frente-amplio": 2231,
+    "independiente": 16,
+    "nacional": 7787
+   },
+   "florida": {
+    "asamblea-popular": 76,
+    "colorado": 3663,
+    "de-los-trabajadores": 6,
+    "frente-amplio": 7553,
+    "independiente": 75,
+    "nacional": 13999
+   },
+   "lavalleja": {
+    "asamblea-popular": 26,
+    "colorado": 3682,
+    "frente-amplio": 4740,
+    "independiente": 100,
+    "nacional": 14743
+   },
+   "maldonado": {
+    "asamblea-popular": 59,
+    "colorado": 7619,
+    "comuna": 82,
+    "de-los-trabajadores": 2,
+    "frente-amplio": 18871,
+    "independiente": 313,
+    "nacional": 26554
+   },
+   "montevideo": {
+    "asamblea-popular": 2706,
+    "colorado": 39861,
+    "comuna": 145,
+    "cuatro-puntos-cardinales": 190,
+    "de-los-trabajadores": 172,
+    "frente-amplio": 224271,
+    "independiente": 1188,
+    "nacional": 135233
+   },
+   "paysandu": {
+    "asamblea-popular": 47,
+    "colorado": 3109,
+    "frente-amplio": 13384,
+    "independiente": 247,
+    "nacional": 22233
+   },
+   "rio_negro": {
+    "asamblea-popular": 21,
+    "colorado": 2936,
+    "frente-amplio": 5898,
+    "independiente": 79,
+    "nacional": 9649
+   },
+   "rivera": {
+    "asamblea-popular": 3,
+    "colorado": 6673,
+    "de-los-trabajadores": 109,
+    "frente-amplio": 7202,
+    "independiente": 61,
+    "nacional": 16882
+   },
+   "rocha": {
+    "asamblea-popular": 91,
+    "colorado": 3622,
+    "de-los-trabajadores": 2,
+    "frente-amplio": 8231,
+    "independiente": 30,
+    "nacional": 11912
+   },
+   "salto": {
+    "asamblea-popular": 10,
+    "colorado": 10460,
+    "cuatro-puntos-cardinales": 16,
+    "frente-amplio": 15025,
+    "independiente": 87,
+    "nacional": 15963
+   },
+   "san_jose": {
+    "asamblea-popular": 182,
+    "colorado": 3145,
+    "cuatro-puntos-cardinales": 19,
+    "frente-amplio": 12141,
+    "independiente": 82,
+    "nacional": 19561
+   },
+   "soriano": {
+    "asamblea-popular": 69,
+    "colorado": 4386,
+    "frente-amplio": 8859,
+    "independiente": 59,
+    "nacional": 16452
+   },
+   "tacuarembo": {
+    "asamblea-popular": 67,
+    "colorado": 4315,
+    "de-los-trabajadores": 1,
+    "frente-amplio": 9783,
+    "independiente": 43,
+    "nacional": 22295
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 17,
+    "colorado": 1717,
+    "frente-amplio": 5607,
+    "independiente": 14,
+    "nacional": 11472
    }
   },
   "internas-2014": {
@@ -2396,6 +2545,16 @@
    "ecologista-radical-intransigente": "PARTIDO ECOLOGISTA RADICAL INTRANSIGENTE",
    "frente-amplio": "FRENTE AMPLIO",
    "nacional": "PARTIDO NACIONAL"
+  },
+  "internas-2009": {
+   "asamblea-popular": "Asamblea Popular",
+   "colorado": "Partido Colorado",
+   "comuna": "Partido Comuna",
+   "cuatro-puntos-cardinales": "Partido Cuatro Puntos Cardinales",
+   "de-los-trabajadores": "Partido de los Trabajadores",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional"
   },
   "internas-2014": {
    "asamblea-popular": "Asamblea Popular",

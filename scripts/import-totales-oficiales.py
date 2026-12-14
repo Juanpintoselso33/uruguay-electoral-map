@@ -11,7 +11,7 @@ oficiales) y los deja en `data/oficial/totales-departamento.json`, que consume
 Uso:  uv run --with polars python scripts/import-totales-oficiales.py [ruta-a-datos-uy]
       (por defecto ~/dev/datos-uy)
 
-Cobertura: nacionales, internas (Órgano Deliberativo Nacional = voto al lema), departamentales
+Cobertura: nacionales, internas 2009-2024 (Órgano Deliberativo Nacional = voto al lema), departamentales
 (ámbito departamental), balotajes y referéndum LUC. Plebiscitos fuera: la Corte publica solo el Sí
 y el "No" del mapa no tiene contraparte oficial por depto.
 """
@@ -40,7 +40,7 @@ def ids_mapa(eleccion):
 
 LEMAS = {  # eleccion → ámbito de votos_lema
     **{f'nacionales-{a}': 'nacional' for a in (2009, 2014, 2019, 2024)},
-    **{f'internas-{a}': 'nacional' for a in (2014, 2019, 2024)},
+    **{f'internas-{a}': 'nacional' for a in (2009, 2014, 2019, 2024)},
     **{f'departamentales-{a}': 'departamental' for a in (2010, 2015, 2020, 2025)},
 }
 CONCEPTOS = {  # eleccion del mapa → (eleccion en datos-uy, {concepto: opcionId})
