@@ -1,0 +1,2492 @@
+{
+ "_fuente": "Corte Electoral, escrutinio definitivo, vía datos-uy (corte.elecciones.votos_lema y corte.elecciones.totales), commit da8ac38, importado 2026-12-14",
+ "elecciones": {
+  "balotaje-2009": {
+   "artigas": {
+    "frente-amplio": 21823,
+    "nacional": 28133
+   },
+   "canelones": {
+    "frente-amplio": 180138,
+    "nacional": 130099
+   },
+   "cerro_largo": {
+    "frente-amplio": 28190,
+    "nacional": 31147
+   },
+   "colonia": {
+    "frente-amplio": 39763,
+    "nacional": 47993
+   },
+   "durazno": {
+    "frente-amplio": 17160,
+    "nacional": 23581
+   },
+   "flores": {
+    "frente-amplio": 7477,
+    "nacional": 11253
+   },
+   "florida": {
+    "frente-amplio": 22196,
+    "nacional": 26612
+   },
+   "lavalleja": {
+    "frente-amplio": 16664,
+    "nacional": 27928
+   },
+   "maldonado": {
+    "frente-amplio": 50314,
+    "nacional": 53110
+   },
+   "montevideo": {
+    "frente-amplio": 552578,
+    "nacional": 332232
+   },
+   "paysandu": {
+    "frente-amplio": 39123,
+    "nacional": 37865
+   },
+   "rio_negro": {
+    "frente-amplio": 17263,
+    "nacional": 18899
+   },
+   "rivera": {
+    "frente-amplio": 29677,
+    "nacional": 39930
+   },
+   "rocha": {
+    "frente-amplio": 24107,
+    "nacional": 26252
+   },
+   "salto": {
+    "frente-amplio": 44375,
+    "nacional": 37944
+   },
+   "san_jose": {
+    "frente-amplio": 33644,
+    "nacional": 34866
+   },
+   "soriano": {
+    "frente-amplio": 30521,
+    "nacional": 29164
+   },
+   "tacuarembo": {
+    "frente-amplio": 27191,
+    "nacional": 37627
+   },
+   "treinta_y_tres": {
+    "frente-amplio": 15434,
+    "nacional": 19875
+   }
+  },
+  "balotaje-2014": {
+   "artigas": {
+    "frente-amplio": 25999,
+    "nacional": 25030
+   },
+   "canelones": {
+    "frente-amplio": 190042,
+    "nacional": 129228
+   },
+   "cerro_largo": {
+    "frente-amplio": 33915,
+    "nacional": 27845
+   },
+   "colonia": {
+    "frente-amplio": 44649,
+    "nacional": 43711
+   },
+   "durazno": {
+    "frente-amplio": 19871,
+    "nacional": 21729
+   },
+   "flores": {
+    "frente-amplio": 8217,
+    "nacional": 11124
+   },
+   "florida": {
+    "frente-amplio": 24105,
+    "nacional": 24807
+   },
+   "lavalleja": {
+    "frente-amplio": 19110,
+    "nacional": 24794
+   },
+   "maldonado": {
+    "frente-amplio": 52679,
+    "nacional": 56611
+   },
+   "montevideo": {
+    "frente-amplio": 524966,
+    "nacional": 331454
+   },
+   "paysandu": {
+    "frente-amplio": 44720,
+    "nacional": 33875
+   },
+   "rio_negro": {
+    "frente-amplio": 19688,
+    "nacional": 18012
+   },
+   "rivera": {
+    "frente-amplio": 35782,
+    "nacional": 35850
+   },
+   "rocha": {
+    "frente-amplio": 26389,
+    "nacional": 24494
+   },
+   "salto": {
+    "frente-amplio": 51469,
+    "nacional": 33317
+   },
+   "san_jose": {
+    "frente-amplio": 37450,
+    "nacional": 32686
+   },
+   "soriano": {
+    "frente-amplio": 33139,
+    "nacional": 28258
+   },
+   "tacuarembo": {
+    "frente-amplio": 31815,
+    "nacional": 34303
+   },
+   "treinta_y_tres": {
+    "frente-amplio": 17563,
+    "nacional": 18613
+   }
+  },
+  "balotaje-2019": {
+   "artigas": {
+    "frente-amplio": 19800,
+    "nacional": 34958
+   },
+   "canelones": {
+    "frente-amplio": 189577,
+    "nacional": 165350
+   },
+   "cerro_largo": {
+    "frente-amplio": 26466,
+    "nacional": 38620
+   },
+   "colonia": {
+    "frente-amplio": 41946,
+    "nacional": 52111
+   },
+   "durazno": {
+    "frente-amplio": 17905,
+    "nacional": 26948
+   },
+   "flores": {
+    "frente-amplio": 6990,
+    "nacional": 13102
+   },
+   "florida": {
+    "frente-amplio": 22419,
+    "nacional": 29257
+   },
+   "lavalleja": {
+    "frente-amplio": 15934,
+    "nacional": 30249
+   },
+   "maldonado": {
+    "frente-amplio": 48768,
+    "nacional": 74193
+   },
+   "montevideo": {
+    "frente-amplio": 507346,
+    "nacional": 383991
+   },
+   "paysandu": {
+    "frente-amplio": 40114,
+    "nacional": 43404
+   },
+   "rio_negro": {
+    "frente-amplio": 17485,
+    "nacional": 22953
+   },
+   "rivera": {
+    "frente-amplio": 24029,
+    "nacional": 52842
+   },
+   "rocha": {
+    "frente-amplio": 24129,
+    "nacional": 30736
+   },
+   "salto": {
+    "frente-amplio": 43398,
+    "nacional": 48240
+   },
+   "san_jose": {
+    "frente-amplio": 35178,
+    "nacional": 40247
+   },
+   "soriano": {
+    "frente-amplio": 30453,
+    "nacional": 34318
+   },
+   "tacuarembo": {
+    "frente-amplio": 26179,
+    "nacional": 44092
+   },
+   "treinta_y_tres": {
+    "frente-amplio": 14155,
+    "nacional": 23702
+   }
+  },
+  "balotaje-2024": {
+   "artigas": {
+    "frente-amplio": 23041,
+    "nacional": 30548
+   },
+   "canelones": {
+    "frente-amplio": 209462,
+    "nacional": 161631
+   },
+   "cerro_largo": {
+    "frente-amplio": 28914,
+    "nacional": 35377
+   },
+   "colonia": {
+    "frente-amplio": 42414,
+    "nacional": 51270
+   },
+   "durazno": {
+    "frente-amplio": 20532,
+    "nacional": 24445
+   },
+   "flores": {
+    "frente-amplio": 7570,
+    "nacional": 12173
+   },
+   "florida": {
+    "frente-amplio": 23698,
+    "nacional": 27110
+   },
+   "lavalleja": {
+    "frente-amplio": 17502,
+    "nacional": 26449
+   },
+   "maldonado": {
+    "frente-amplio": 54105,
+    "nacional": 76898
+   },
+   "montevideo": {
+    "frente-amplio": 508730,
+    "nacional": 360355
+   },
+   "paysandu": {
+    "frente-amplio": 42060,
+    "nacional": 40681
+   },
+   "rio_negro": {
+    "frente-amplio": 19621,
+    "nacional": 20266
+   },
+   "rivera": {
+    "frente-amplio": 27782,
+    "nacional": 47475
+   },
+   "rocha": {
+    "frente-amplio": 26570,
+    "nacional": 29626
+   },
+   "salto": {
+    "frente-amplio": 45991,
+    "nacional": 45185
+   },
+   "san_jose": {
+    "frente-amplio": 38303,
+    "nacional": 37584
+   },
+   "soriano": {
+    "frente-amplio": 30949,
+    "nacional": 32734
+   },
+   "tacuarembo": {
+    "frente-amplio": 29886,
+    "nacional": 39190
+   },
+   "treinta_y_tres": {
+    "frente-amplio": 15703,
+    "nacional": 20540
+   }
+  },
+  "departamentales-2010": {
+   "artigas": {
+    "asamblea-popular": 119,
+    "colorado": 4784,
+    "frente-amplio": 22578,
+    "independiente": 57,
+    "nacional": 20091
+   },
+   "canelones": {
+    "asamblea-popular": 2083,
+    "colorado": 29920,
+    "frente-amplio": 164849,
+    "independiente": 3504,
+    "nacional": 71666
+   },
+   "cerro_largo": {
+    "asamblea-popular": 65,
+    "colorado": 4599,
+    "frente-amplio": 21484,
+    "nacional": 29876
+   },
+   "colonia": {
+    "asamblea-popular": 131,
+    "colorado": 8983,
+    "frente-amplio": 27316,
+    "nacional": 45751
+   },
+   "durazno": {
+    "asamblea-popular": 157,
+    "colorado": 2663,
+    "frente-amplio": 10939,
+    "independiente": 310,
+    "nacional": 25294
+   },
+   "flores": {
+    "colorado": 1973,
+    "frente-amplio": 4530,
+    "independiente": 130,
+    "nacional": 11479
+   },
+   "florida": {
+    "asamblea-popular": 144,
+    "colorado": 5152,
+    "frente-amplio": 20916,
+    "nacional": 21168
+   },
+   "lavalleja": {
+    "asamblea-popular": 52,
+    "colorado": 3903,
+    "frente-amplio": 14568,
+    "independiente": 292,
+    "nacional": 24068
+   },
+   "maldonado": {
+    "asamblea-popular": 170,
+    "colorado": 13443,
+    "frente-amplio": 50955,
+    "independiente": 957,
+    "nacional": 32415
+   },
+   "montevideo": {
+    "asamblea-popular": 10057,
+    "colorado": 159976,
+    "frente-amplio": 405601,
+    "independiente": 11452,
+    "nacional": 174917
+   },
+   "paysandu": {
+    "asamblea-popular": 411,
+    "colorado": 5957,
+    "frente-amplio": 32831,
+    "nacional": 34152
+   },
+   "rio_negro": {
+    "colorado": 5686,
+    "frente-amplio": 13489,
+    "nacional": 15546
+   },
+   "rivera": {
+    "colorado": 34666,
+    "frente-amplio": 15232,
+    "independiente": 202,
+    "nacional": 17698
+   },
+   "rocha": {
+    "asamblea-popular": 275,
+    "colorado": 4009,
+    "frente-amplio": 27123,
+    "independiente": 225,
+    "nacional": 15559
+   },
+   "salto": {
+    "asamblea-popular": 107,
+    "colorado": 35027,
+    "frente-amplio": 33693,
+    "independiente": 597,
+    "nacional": 10401
+   },
+   "san_jose": {
+    "asamblea-popular": 332,
+    "colorado": 2729,
+    "frente-amplio": 22690,
+    "independiente": 446,
+    "nacional": 39109
+   },
+   "soriano": {
+    "asamblea-popular": 181,
+    "colorado": 3726,
+    "frente-amplio": 19558,
+    "independiente": 332,
+    "nacional": 33033
+   },
+   "tacuarembo": {
+    "colorado": 3370,
+    "frente-amplio": 15266,
+    "nacional": 44197
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 89,
+    "colorado": 1919,
+    "frente-amplio": 14677,
+    "independiente": 105,
+    "nacional": 17902
+   }
+  },
+  "departamentales-2015": {
+   "artigas": {
+    "colorado": 6445,
+    "frente-amplio": 17741,
+    "nacional": 24996
+   },
+   "canelones": {
+    "asamblea-popular": 3778,
+    "colorado": 25881,
+    "frente-amplio": 158437,
+    "independiente": 3997,
+    "nacional": 77014,
+    "trabajadores": 569
+   },
+   "cerro_largo": {
+    "asamblea-popular": 126,
+    "colorado": 1875,
+    "frente-amplio": 20696,
+    "nacional": 37756
+   },
+   "colonia": {
+    "asamblea-popular": 387,
+    "colorado": 2986,
+    "frente-amplio": 32592,
+    "nacional": 47180
+   },
+   "durazno": {
+    "asamblea-popular": 433,
+    "colorado": 2043,
+    "frente-amplio": 11379,
+    "independiente": 414,
+    "nacional": 27469
+   },
+   "flores": {
+    "asamblea-popular": 100,
+    "colorado": 1123,
+    "frente-amplio": 2276,
+    "nacional": 15922
+   },
+   "florida": {
+    "asamblea-popular": 328,
+    "colorado": 3205,
+    "frente-amplio": 15656,
+    "independiente": 515,
+    "nacional": 29130
+   },
+   "lavalleja": {
+    "asamblea-popular": 206,
+    "colorado": 3152,
+    "frente-amplio": 15245,
+    "independiente": 280,
+    "nacional": 24465
+   },
+   "maldonado": {
+    "asamblea-popular": 753,
+    "colorado": 8117,
+    "frente-amplio": 44105,
+    "independiente": 862,
+    "nacional": 50674
+   },
+   "montevideo": {
+    "asamblea-popular": 9813,
+    "concertacion": 333743,
+    "ecologista-radical-intransigente": 5234,
+    "frente-amplio": 447288,
+    "independiente": 5658,
+    "trabajadores": 1326
+   },
+   "paysandu": {
+    "asamblea-popular": 1220,
+    "colorado": 4161,
+    "frente-amplio": 35742,
+    "nacional": 34383
+   },
+   "rio_negro": {
+    "asamblea-popular": 131,
+    "colorado": 3309,
+    "frente-amplio": 16337,
+    "independiente": 280,
+    "nacional": 16100
+   },
+   "rivera": {
+    "asamblea-popular": 251,
+    "colorado": 41304,
+    "frente-amplio": 14010,
+    "independiente": 369,
+    "nacional": 14075,
+    "trabajadores": 132
+   },
+   "rocha": {
+    "asamblea-popular": 597,
+    "colorado": 1689,
+    "frente-amplio": 23230,
+    "independiente": 665,
+    "nacional": 21302
+   },
+   "salto": {
+    "asamblea-popular": 158,
+    "colorado": 38755,
+    "frente-amplio": 40258,
+    "independiente": 732,
+    "nacional": 5689
+   },
+   "san_jose": {
+    "asamblea-popular": 721,
+    "colorado": 1336,
+    "frente-amplio": 21719,
+    "independiente": 968,
+    "nacional": 40413
+   },
+   "soriano": {
+    "asamblea-popular": 439,
+    "colorado": 5247,
+    "frente-amplio": 14093,
+    "nacional": 39050
+   },
+   "tacuarembo": {
+    "asamblea-popular": 406,
+    "colorado": 4350,
+    "frente-amplio": 19977,
+    "nacional": 38994
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 359,
+    "colorado": 709,
+    "frente-amplio": 10878,
+    "nacional": 23690
+   }
+  },
+  "departamentales-2020": {
+   "artigas": {
+    "asamblea-popular": 63,
+    "colorado": 3168,
+    "frente-amplio": 10905,
+    "nacional": 34906
+   },
+   "canelones": {
+    "asamblea-popular": 1203,
+    "cabildo-abierto": 8937,
+    "colorado": 14846,
+    "frente-amplio": 180200,
+    "nacional": 90098,
+    "verde-animalista": 1230
+   },
+   "cerro_largo": {
+    "colorado": 652,
+    "frente-amplio": 8118,
+    "nacional": 53484
+   },
+   "colonia": {
+    "asamblea-popular": 333,
+    "colorado": 6066,
+    "frente-amplio": 29851,
+    "nacional": 43376
+   },
+   "durazno": {
+    "asamblea-popular": 343,
+    "cabildo-abierto": 2545,
+    "colorado": 4912,
+    "frente-amplio": 9652,
+    "independiente": 375,
+    "nacional": 22024
+   },
+   "flores": {
+    "asamblea-popular": 54,
+    "cabildo-abierto": 889,
+    "colorado": 3632,
+    "frente-amplio": 4186,
+    "nacional": 10033
+   },
+   "florida": {
+    "cabildo-abierto": 1090,
+    "colorado": 4197,
+    "frente-amplio": 16360,
+    "nacional": 25118
+   },
+   "lavalleja": {
+    "asamblea-popular": 121,
+    "cabildo-abierto": 1975,
+    "colorado": 4745,
+    "frente-amplio": 9318,
+    "independiente": 183,
+    "nacional": 24430
+   },
+   "maldonado": {
+    "asamblea-popular": 565,
+    "cabildo-abierto": 2221,
+    "colorado": 5660,
+    "frente-amplio": 31681,
+    "nacional": 69117,
+    "verde-animalista": 554
+   },
+   "montevideo": {
+    "asamblea-popular": 3765,
+    "frente-amplio": 456695,
+    "independiente": 351207,
+    "verde-animalista": 3529
+   },
+   "paysandu": {
+    "asamblea-popular": 365,
+    "colorado": 3207,
+    "ecologista-radical-intransigente": 515,
+    "frente-amplio": 33211,
+    "nacional": 40249
+   },
+   "rio_negro": {
+    "cabildo-abierto": 798,
+    "colorado": 2492,
+    "frente-amplio": 16280,
+    "nacional": 18057
+   },
+   "rivera": {
+    "asamblea-popular": 91,
+    "cabildo-abierto": 3438,
+    "colorado": 42085,
+    "frente-amplio": 6643,
+    "nacional": 17652
+   },
+   "rocha": {
+    "asamblea-popular": 109,
+    "colorado": 1595,
+    "frente-amplio": 22873,
+    "nacional": 24169,
+    "verde-animalista": 204
+   },
+   "salto": {
+    "asamblea-popular": 231,
+    "colorado": 18006,
+    "frente-amplio": 37153,
+    "nacional": 32408
+   },
+   "san_jose": {
+    "asamblea-popular": 301,
+    "cabildo-abierto": 1440,
+    "colorado": 2190,
+    "frente-amplio": 23997,
+    "independiente": 426,
+    "nacional": 36172
+   },
+   "soriano": {
+    "asamblea-popular": 150,
+    "cabildo-abierto": 1207,
+    "colorado": 6272,
+    "ecologista-radical-intransigente": 882,
+    "frente-amplio": 15262,
+    "nacional": 34921
+   },
+   "tacuarembo": {
+    "asamblea-popular": 196,
+    "cabildo-abierto": 6756,
+    "colorado": 5235,
+    "frente-amplio": 12024,
+    "nacional": 39707
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 137,
+    "colorado": 998,
+    "frente-amplio": 7216,
+    "nacional": 26498
+   }
+  },
+  "departamentales-2025": {
+   "artigas": {
+    "cabildo-abierto": 4915,
+    "colorado": 3345,
+    "frente-amplio": 14954,
+    "nacional": 25673
+   },
+   "canelones": {
+    "asamblea-popular": 1147,
+    "coalicion-republicana": 128762,
+    "frente-amplio": 177100
+   },
+   "cerro_largo": {
+    "colorado": 753,
+    "frente-amplio": 6466,
+    "nacional": 55318
+   },
+   "colonia": {
+    "asamblea-popular": 205,
+    "colorado": 2642,
+    "frente-amplio": 27914,
+    "nacional": 50322
+   },
+   "durazno": {
+    "asamblea-popular": 121,
+    "cabildo-abierto": 243,
+    "colorado": 2985,
+    "frente-amplio": 14928,
+    "nacional": 24778
+   },
+   "flores": {
+    "cabildo-abierto": 188,
+    "colorado": 1178,
+    "frente-amplio": 3398,
+    "nacional": 14489
+   },
+   "florida": {
+    "asamblea-popular": 77,
+    "colorado": 3318,
+    "frente-amplio": 18996,
+    "nacional": 26244
+   },
+   "lavalleja": {
+    "asamblea-popular": 104,
+    "colorado": 5147,
+    "frente-amplio": 17535,
+    "nacional": 17440
+   },
+   "maldonado": {
+    "asamblea-popular": 327,
+    "colorado": 4798,
+    "frente-amplio": 32641,
+    "nacional": 79614
+   },
+   "montevideo": {
+    "asamblea-popular": 4428,
+    "coalicion-republicana": 348590,
+    "frente-amplio": 426386
+   },
+   "paysandu": {
+    "asamblea-popular": 312,
+    "cabildo-abierto": 180,
+    "colorado": 2675,
+    "frente-amplio": 26202,
+    "nacional": 49095
+   },
+   "rio_negro": {
+    "cabildo-abierto": 414,
+    "colorado": 6448,
+    "frente-amplio": 17841,
+    "nacional": 11948
+   },
+   "rivera": {
+    "asamblea-popular": 130,
+    "colorado": 43606,
+    "frente-amplio": 10363,
+    "nacional": 16542
+   },
+   "rocha": {
+    "asamblea-popular": 88,
+    "colorado": 937,
+    "frente-amplio": 19861,
+    "nacional": 29361
+   },
+   "salto": {
+    "coalicion-republicana": 51157,
+    "frente-amplio": 37249
+   },
+   "san_jose": {
+    "asamblea-popular": 134,
+    "colorado": 1948,
+    "frente-amplio": 27206,
+    "nacional": 38940
+   },
+   "soriano": {
+    "asamblea-popular": 75,
+    "cabildo-abierto": 564,
+    "colorado": 6946,
+    "ecologista-radical-intransigente": 1002,
+    "frente-amplio": 20026,
+    "nacional": 29135
+   },
+   "tacuarembo": {
+    "colorado": 5063,
+    "frente-amplio": 14572,
+    "nacional": 44988
+   },
+   "treinta_y_tres": {
+    "colorado": 985,
+    "frente-amplio": 7053,
+    "nacional": 26672
+   }
+  },
+  "internas-2014": {
+   "artigas": {
+    "asamblea-popular": 23,
+    "colorado": 5155,
+    "de-los-trabajadores": 3,
+    "frente-amplio": 5889,
+    "independiente": 19,
+    "nacional": 11353,
+    "union-para-el-cambio": 89
+   },
+   "canelones": {
+    "asamblea-popular": 817,
+    "colorado": 18885,
+    "de-la-concertacion": 44,
+    "de-los-trabajadores": 116,
+    "ecologista-radical-intransigente": 440,
+    "frente-amplio": 46195,
+    "independiente": 583,
+    "nacional": 55937,
+    "unidos": 92,
+    "union-para-el-cambio": 36
+   },
+   "cerro_largo": {
+    "asamblea-popular": 59,
+    "colorado": 2656,
+    "de-los-trabajadores": 8,
+    "frente-amplio": 5393,
+    "independiente": 71,
+    "nacional": 19888
+   },
+   "colonia": {
+    "asamblea-popular": 88,
+    "colorado": 4631,
+    "de-los-trabajadores": 5,
+    "frente-amplio": 10522,
+    "independiente": 193,
+    "nacional": 23919,
+    "union-para-el-cambio": 32
+   },
+   "durazno": {
+    "asamblea-popular": 79,
+    "colorado": 2017,
+    "de-los-trabajadores": 5,
+    "frente-amplio": 3296,
+    "independiente": 118,
+    "nacional": 16339
+   },
+   "flores": {
+    "asamblea-popular": 16,
+    "colorado": 987,
+    "frente-amplio": 1539,
+    "independiente": 4,
+    "nacional": 7407,
+    "union-para-el-cambio": 8
+   },
+   "florida": {
+    "asamblea-popular": 92,
+    "colorado": 3225,
+    "de-los-trabajadores": 15,
+    "frente-amplio": 5209,
+    "independiente": 91,
+    "nacional": 12995,
+    "union-para-el-cambio": 6
+   },
+   "lavalleja": {
+    "asamblea-popular": 20,
+    "colorado": 3338,
+    "frente-amplio": 3986,
+    "independiente": 102,
+    "nacional": 11369,
+    "union-para-el-cambio": 7
+   },
+   "maldonado": {
+    "asamblea-popular": 127,
+    "colorado": 7849,
+    "de-los-trabajadores": 10,
+    "frente-amplio": 14542,
+    "independiente": 258,
+    "nacional": 20660,
+    "unidos": 49,
+    "union-para-el-cambio": 13
+   },
+   "montevideo": {
+    "asamblea-popular": 2909,
+    "colorado": 39052,
+    "de-la-concertacion": 1135,
+    "de-los-trabajadores": 425,
+    "ecologista-radical-intransigente": 1156,
+    "frente-amplio": 139910,
+    "independiente": 1565,
+    "nacional": 122834,
+    "unidos": 159,
+    "union-para-el-cambio": 104
+   },
+   "paysandu": {
+    "asamblea-popular": 170,
+    "colorado": 3762,
+    "frente-amplio": 11587,
+    "independiente": 122,
+    "nacional": 20222
+   },
+   "rio_negro": {
+    "asamblea-popular": 24,
+    "colorado": 3758,
+    "de-los-trabajadores": 1,
+    "frente-amplio": 5319,
+    "independiente": 56,
+    "nacional": 7934
+   },
+   "rivera": {
+    "asamblea-popular": 19,
+    "colorado": 12650,
+    "de-los-trabajadores": 58,
+    "frente-amplio": 5316,
+    "independiente": 122,
+    "nacional": 10533
+   },
+   "rocha": {
+    "asamblea-popular": 131,
+    "colorado": 2855,
+    "de-los-trabajadores": 1,
+    "frente-amplio": 5951,
+    "independiente": 171,
+    "nacional": 8575
+   },
+   "salto": {
+    "asamblea-popular": 7,
+    "colorado": 17671,
+    "de-los-trabajadores": 5,
+    "frente-amplio": 11963,
+    "independiente": 397,
+    "nacional": 9384,
+    "union-para-el-cambio": 3
+   },
+   "san_jose": {
+    "asamblea-popular": 163,
+    "colorado": 3256,
+    "de-los-trabajadores": 2,
+    "frente-amplio": 8210,
+    "independiente": 109,
+    "nacional": 15110,
+    "union-para-el-cambio": 14
+   },
+   "soriano": {
+    "asamblea-popular": 75,
+    "colorado": 3790,
+    "de-los-trabajadores": 38,
+    "frente-amplio": 6436,
+    "independiente": 45,
+    "nacional": 13030
+   },
+   "tacuarembo": {
+    "asamblea-popular": 82,
+    "colorado": 3415,
+    "de-los-trabajadores": 7,
+    "frente-amplio": 6733,
+    "independiente": 65,
+    "nacional": 19317
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 51,
+    "colorado": 1147,
+    "frente-amplio": 3976,
+    "independiente": 58,
+    "nacional": 11389,
+    "union-para-el-cambio": 8
+   }
+  },
+  "internas-2019": {
+   "artigas": {
+    "asamblea-popular": 25,
+    "cabildo-abierto": 3688,
+    "colorado": 2780,
+    "de-la-gente": 47,
+    "frente-amplio": 4235,
+    "independiente": 10,
+    "nacional": 15669
+   },
+   "canelones": {
+    "asamblea-popular": 584,
+    "cabildo-abierto": 5083,
+    "colorado": 21288,
+    "de-la-gente": 1627,
+    "de-los-trabajadores": 88,
+    "democratico-unido-pdu": 4,
+    "ecologista-radical-intransigente": 610,
+    "frente-amplio": 40410,
+    "independiente": 360,
+    "nacional": 62404,
+    "orden-republicano": 37,
+    "verde-animalista": 529
+   },
+   "cerro_largo": {
+    "asamblea-popular": 33,
+    "cabildo-abierto": 2503,
+    "colorado": 1871,
+    "de-la-gente": 75,
+    "frente-amplio": 3818,
+    "independiente": 18,
+    "nacional": 25761
+   },
+   "colonia": {
+    "asamblea-popular": 117,
+    "cabildo-abierto": 1305,
+    "colorado": 8078,
+    "de-la-gente": 373,
+    "de-los-trabajadores": 11,
+    "ecologista-radical-intransigente": 91,
+    "frente-amplio": 9188,
+    "independiente": 117,
+    "nacional": 22661,
+    "orden-republicano": 23
+   },
+   "durazno": {
+    "abriendo-caminos": 11,
+    "asamblea-popular": 92,
+    "cabildo-abierto": 1476,
+    "colorado": 3246,
+    "de-la-gente": 5,
+    "de-los-trabajadores": 9,
+    "democratico-unido-pdu": 15,
+    "digital": 90,
+    "frente-amplio": 2970,
+    "independiente": 71,
+    "nacional": 15321
+   },
+   "flores": {
+    "asamblea-popular": 11,
+    "cabildo-abierto": 582,
+    "colorado": 2115,
+    "de-la-gente": 74,
+    "democratico-unido-pdu": 3,
+    "frente-amplio": 1332,
+    "independiente": 16,
+    "nacional": 6294
+   },
+   "florida": {
+    "asamblea-popular": 48,
+    "cabildo-abierto": 805,
+    "colorado": 3880,
+    "de-la-gente": 83,
+    "de-los-trabajadores": 8,
+    "ecologista-radical-intransigente": 23,
+    "frente-amplio": 4049,
+    "independiente": 46,
+    "nacional": 14603,
+    "verde-animalista": 180
+   },
+   "lavalleja": {
+    "asamblea-popular": 19,
+    "cabildo-abierto": 1491,
+    "colorado": 4215,
+    "de-la-gente": 192,
+    "frente-amplio": 2919,
+    "independiente": 73,
+    "nacional": 12938
+   },
+   "maldonado": {
+    "asamblea-popular": 127,
+    "cabildo-abierto": 2348,
+    "colorado": 8010,
+    "de-la-gente": 578,
+    "de-los-trabajadores": 14,
+    "ecologista-radical-intransigente": 308,
+    "frente-amplio": 10412,
+    "independiente": 159,
+    "nacional": 32688,
+    "orden-republicano": 8,
+    "verde-animalista": 224
+   },
+   "montevideo": {
+    "abriendo-caminos": 124,
+    "asamblea-popular": 2433,
+    "cabildo-abierto": 12754,
+    "colorado": 69589,
+    "de-la-concertacion": 486,
+    "de-la-gente": 2434,
+    "de-los-trabajadores": 379,
+    "democratico-unido-pdu": 20,
+    "digital": 515,
+    "ecologista-radical-intransigente": 1134,
+    "frente-amplio": 126735,
+    "independiente": 640,
+    "nacional": 114487,
+    "orden-republicano": 168,
+    "verde-animalista": 1957
+   },
+   "paysandu": {
+    "asamblea-popular": 194,
+    "cabildo-abierto": 1158,
+    "colorado": 4901,
+    "de-la-gente": 91,
+    "ecologista-radical-intransigente": 84,
+    "frente-amplio": 9401,
+    "independiente": 75,
+    "nacional": 22492
+   },
+   "rio_negro": {
+    "asamblea-popular": 16,
+    "cabildo-abierto": 806,
+    "colorado": 3912,
+    "de-la-gente": 71,
+    "frente-amplio": 4374,
+    "independiente": 64,
+    "nacional": 8989
+   },
+   "rivera": {
+    "asamblea-popular": 35,
+    "cabildo-abierto": 4353,
+    "colorado": 14588,
+    "de-la-gente": 79,
+    "de-los-trabajadores": 19,
+    "democratico-unido-pdu": 1,
+    "frente-amplio": 3450,
+    "independiente": 48,
+    "nacional": 13149
+   },
+   "rocha": {
+    "asamblea-popular": 50,
+    "cabildo-abierto": 2580,
+    "colorado": 3067,
+    "de-la-gente": 139,
+    "de-los-trabajadores": 7,
+    "ecologista-radical-intransigente": 146,
+    "frente-amplio": 4721,
+    "independiente": 55,
+    "nacional": 11413,
+    "verde-animalista": 105
+   },
+   "salto": {
+    "asamblea-popular": 42,
+    "cabildo-abierto": 1926,
+    "colorado": 15227,
+    "de-la-gente": 257,
+    "frente-amplio": 10411,
+    "independiente": 95,
+    "nacional": 13437
+   },
+   "san_jose": {
+    "asamblea-popular": 152,
+    "cabildo-abierto": 1201,
+    "colorado": 4625,
+    "de-la-gente": 143,
+    "de-los-trabajadores": 4,
+    "ecologista-radical-intransigente": 43,
+    "frente-amplio": 7383,
+    "independiente": 82,
+    "nacional": 17246,
+    "verde-animalista": 35
+   },
+   "soriano": {
+    "asamblea-popular": 103,
+    "cabildo-abierto": 1238,
+    "colorado": 5119,
+    "de-la-gente": 61,
+    "de-los-trabajadores": 27,
+    "ecologista-radical-intransigente": 165,
+    "frente-amplio": 5024,
+    "independiente": 21,
+    "nacional": 15708,
+    "orden-republicano": 14
+   },
+   "tacuarembo": {
+    "asamblea-popular": 59,
+    "cabildo-abierto": 2820,
+    "colorado": 6307,
+    "de-la-gente": 409,
+    "democratico-unido-pdu": 91,
+    "frente-amplio": 5305,
+    "independiente": 115,
+    "nacional": 19223
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 24,
+    "cabildo-abierto": 1368,
+    "colorado": 1821,
+    "de-la-gente": 61,
+    "frente-amplio": 2485,
+    "independiente": 8,
+    "nacional": 12312,
+    "verde-animalista": 45
+   }
+  },
+  "internas-2024": {
+   "artigas": {
+    "asamblea-popular": 5,
+    "avanzar-republicano": 1,
+    "basta-ya": 20,
+    "cabildo-abierto": 2025,
+    "colorado": 1763,
+    "de-la-armonia": 1,
+    "devolucion": 2,
+    "ecologista-radical-intransigente": 1,
+    "frente-amplio": 4941,
+    "identidad-soberana": 19,
+    "independiente": 56,
+    "nacional": 12817,
+    "por-los-cambios-necesarios-pcn": 39
+   },
+   "canelones": {
+    "asamblea-popular": 341,
+    "avanzar-republicano": 53,
+    "basta-ya": 160,
+    "cabildo-abierto": 1581,
+    "coalicion-republicana": 168,
+    "colorado": 12493,
+    "constitucional-ambientalista": 134,
+    "de-la-armonia": 19,
+    "ecologista-radical-intransigente": 112,
+    "frente-amplio": 76884,
+    "identidad-soberana": 673,
+    "independiente": 242,
+    "nacional": 39970,
+    "patria-alternativa": 88,
+    "por-los-cambios-necesarios-pcn": 30,
+    "verde-animalista": 274
+   },
+   "cerro_largo": {
+    "cabildo-abierto": 889,
+    "colorado": 1269,
+    "constitucional-ambientalista": 115,
+    "de-la-armonia": 2,
+    "devolucion": 12,
+    "ecologista-radical-intransigente": 5,
+    "frente-amplio": 4944,
+    "identidad-soberana": 159,
+    "independiente": 95,
+    "nacional": 21585,
+    "patria-alternativa": 23,
+    "por-los-cambios-necesarios-pcn": 62
+   },
+   "colonia": {
+    "asamblea-popular": 45,
+    "avanzar-republicano": 285,
+    "basta-ya": 53,
+    "cabildo-abierto": 377,
+    "colorado": 2890,
+    "constitucional-ambientalista": 14,
+    "de-la-armonia": 42,
+    "ecologista-radical-intransigente": 21,
+    "frente-amplio": 12150,
+    "identidad-soberana": 107,
+    "independiente": 127,
+    "nacional": 19598,
+    "patria-alternativa": 20,
+    "por-los-cambios-necesarios-pcn": 23
+   },
+   "durazno": {
+    "asamblea-popular": 45,
+    "basta-ya": 6,
+    "cabildo-abierto": 303,
+    "colorado": 2288,
+    "constitucional-ambientalista": 1,
+    "ecologista-radical-intransigente": 3,
+    "frente-amplio": 4958,
+    "identidad-soberana": 43,
+    "independiente": 87,
+    "nacional": 10452,
+    "por-los-cambios-necesarios-pcn": 51
+   },
+   "flores": {
+    "asamblea-popular": 3,
+    "avanzar-republicano": 2,
+    "basta-ya": 16,
+    "cabildo-abierto": 108,
+    "colorado": 1156,
+    "de-la-armonia": 1,
+    "ecologista-radical-intransigente": 7,
+    "frente-amplio": 1954,
+    "independiente": 25,
+    "nacional": 6229,
+    "por-los-cambios-necesarios-pcn": 45
+   },
+   "florida": {
+    "asamblea-popular": 27,
+    "avanzar-republicano": 5,
+    "basta-ya": 18,
+    "cabildo-abierto": 173,
+    "colorado": 1981,
+    "constitucional-ambientalista": 15,
+    "ecologista-radical-intransigente": 54,
+    "frente-amplio": 6791,
+    "identidad-soberana": 62,
+    "independiente": 87,
+    "nacional": 10835,
+    "por-los-cambios-necesarios-pcn": 58,
+    "verde-animalista": 44
+   },
+   "lavalleja": {
+    "asamblea-popular": 15,
+    "avanzar-republicano": 79,
+    "basta-ya": 16,
+    "cabildo-abierto": 358,
+    "colorado": 2264,
+    "constitucional-ambientalista": 9,
+    "de-la-armonia": 3,
+    "ecologista-radical-intransigente": 11,
+    "frente-amplio": 4294,
+    "identidad-soberana": 77,
+    "independiente": 53,
+    "nacional": 8525,
+    "por-los-cambios-necesarios-pcn": 4
+   },
+   "maldonado": {
+    "asamblea-popular": 124,
+    "avanzar-republicano": 5,
+    "basta-ya": 55,
+    "cabildo-abierto": 587,
+    "colorado": 3732,
+    "constitucional-ambientalista": 65,
+    "de-la-armonia": 162,
+    "devolucion": 43,
+    "ecologista-radical-intransigente": 65,
+    "frente-amplio": 15661,
+    "identidad-soberana": 470,
+    "independiente": 118,
+    "libertario": 104,
+    "nacional": 32000,
+    "patria-alternativa": 35,
+    "por-los-cambios-necesarios-pcn": 12,
+    "verde-animalista": 8
+   },
+   "montevideo": {
+    "asamblea-popular": 1254,
+    "avanzar-republicano": 99,
+    "basta-ya": 319,
+    "cabildo-abierto": 5680,
+    "coalicion-republicana": 690,
+    "colorado": 35060,
+    "constitucional-ambientalista": 607,
+    "de-la-armonia": 46,
+    "devolucion": 14,
+    "ecologista-radical-intransigente": 351,
+    "frente-amplio": 206976,
+    "identidad-soberana": 2077,
+    "independiente": 1416,
+    "libertario": 342,
+    "nacional": 68510,
+    "patria-alternativa": 141,
+    "por-los-cambios-necesarios-pcn": 151,
+    "verde-animalista": 977
+   },
+   "paysandu": {
+    "asamblea-popular": 91,
+    "avanzar-republicano": 3,
+    "basta-ya": 82,
+    "cabildo-abierto": 415,
+    "colorado": 2853,
+    "constitucional-ambientalista": 103,
+    "devolucion": 21,
+    "ecologista-radical-intransigente": 14,
+    "frente-amplio": 11443,
+    "identidad-soberana": 207,
+    "independiente": 59,
+    "nacional": 15183,
+    "patria-alternativa": 77,
+    "por-los-cambios-necesarios-pcn": 43,
+    "verde-animalista": 76
+   },
+   "rio_negro": {
+    "avanzar-republicano": 1,
+    "basta-ya": 9,
+    "cabildo-abierto": 319,
+    "colorado": 2339,
+    "constitucional-ambientalista": 3,
+    "ecologista-radical-intransigente": 4,
+    "frente-amplio": 5986,
+    "identidad-soberana": 101,
+    "independiente": 72,
+    "nacional": 4818,
+    "por-los-cambios-necesarios-pcn": 8
+   },
+   "rivera": {
+    "asamblea-popular": 42,
+    "avanzar-republicano": 1,
+    "basta-ya": 74,
+    "cabildo-abierto": 1582,
+    "colorado": 11245,
+    "constitucional-ambientalista": 19,
+    "devolucion": 5,
+    "ecologista-radical-intransigente": 13,
+    "frente-amplio": 5061,
+    "identidad-soberana": 53,
+    "independiente": 49,
+    "nacional": 8596,
+    "por-los-cambios-necesarios-pcn": 11
+   },
+   "rocha": {
+    "asamblea-popular": 63,
+    "basta-ya": 2,
+    "cabildo-abierto": 257,
+    "colorado": 2291,
+    "constitucional-ambientalista": 18,
+    "de-la-armonia": 48,
+    "devolucion": 10,
+    "ecologista-radical-intransigente": 13,
+    "frente-amplio": 7830,
+    "identidad-soberana": 112,
+    "independiente": 52,
+    "nacional": 9286,
+    "por-los-cambios-necesarios-pcn": 26
+   },
+   "salto": {
+    "asamblea-popular": 7,
+    "basta-ya": 132,
+    "cabildo-abierto": 1646,
+    "coalicion-republicana": 195,
+    "colorado": 8798,
+    "constitucional-ambientalista": 56,
+    "devolucion": 9,
+    "ecologista-radical-intransigente": 14,
+    "frente-amplio": 17140,
+    "identidad-soberana": 154,
+    "independiente": 122,
+    "libertario": 46,
+    "nacional": 11226,
+    "por-los-cambios-necesarios-pcn": 38
+   },
+   "san_jose": {
+    "asamblea-popular": 58,
+    "avanzar-republicano": 22,
+    "basta-ya": 16,
+    "cabildo-abierto": 378,
+    "colorado": 1917,
+    "de-la-armonia": 19,
+    "ecologista-radical-intransigente": 47,
+    "frente-amplio": 11660,
+    "identidad-soberana": 111,
+    "independiente": 66,
+    "nacional": 15460,
+    "por-los-cambios-necesarios-pcn": 36
+   },
+   "soriano": {
+    "asamblea-popular": 25,
+    "avanzar-republicano": 17,
+    "basta-ya": 38,
+    "cabildo-abierto": 366,
+    "colorado": 3551,
+    "devolucion": 2,
+    "ecologista-radical-intransigente": 121,
+    "frente-amplio": 8133,
+    "identidad-soberana": 169,
+    "independiente": 29,
+    "nacional": 10531,
+    "por-los-cambios-necesarios-pcn": 23
+   },
+   "tacuarembo": {
+    "asamblea-popular": 55,
+    "basta-ya": 27,
+    "cabildo-abierto": 543,
+    "colorado": 4769,
+    "constitucional-ambientalista": 44,
+    "de-la-armonia": 1,
+    "devolucion": 198,
+    "ecologista-radical-intransigente": 11,
+    "frente-amplio": 7201,
+    "identidad-soberana": 62,
+    "independiente": 89,
+    "nacional": 14833,
+    "por-los-cambios-necesarios-pcn": 58
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 7,
+    "avanzar-republicano": 4,
+    "basta-ya": 10,
+    "cabildo-abierto": 240,
+    "colorado": 842,
+    "constitucional-ambientalista": 10,
+    "ecologista-radical-intransigente": 10,
+    "frente-amplio": 3410,
+    "identidad-soberana": 83,
+    "independiente": 3,
+    "nacional": 10804,
+    "por-los-cambios-necesarios-pcn": 13,
+    "verde-animalista": 23
+   }
+  },
+  "nacionales-2009": {
+   "artigas": {
+    "asamblea-popular": 113,
+    "colorado": 9801,
+    "frente-amplio": 19362,
+    "independiente": 422,
+    "nacional": 21464
+   },
+   "canelones": {
+    "asamblea-popular": 2374,
+    "colorado": 46580,
+    "frente-amplio": 166185,
+    "independiente": 7888,
+    "nacional": 91412
+   },
+   "cerro_largo": {
+    "asamblea-popular": 162,
+    "colorado": 8489,
+    "frente-amplio": 24968,
+    "independiente": 609,
+    "nacional": 26508
+   },
+   "colonia": {
+    "asamblea-popular": 216,
+    "colorado": 19221,
+    "frente-amplio": 35369,
+    "independiente": 2134,
+    "nacional": 32720
+   },
+   "durazno": {
+    "asamblea-popular": 121,
+    "colorado": 8019,
+    "frente-amplio": 14870,
+    "independiente": 876,
+    "nacional": 17819
+   },
+   "flores": {
+    "asamblea-popular": 73,
+    "colorado": 4162,
+    "frente-amplio": 6146,
+    "independiente": 243,
+    "nacional": 8815
+   },
+   "florida": {
+    "asamblea-popular": 227,
+    "colorado": 10459,
+    "frente-amplio": 19750,
+    "independiente": 1147,
+    "nacional": 18604
+   },
+   "lavalleja": {
+    "asamblea-popular": 128,
+    "colorado": 10488,
+    "frente-amplio": 14411,
+    "independiente": 1040,
+    "nacional": 19522
+   },
+   "maldonado": {
+    "asamblea-popular": 318,
+    "colorado": 23231,
+    "frente-amplio": 44580,
+    "independiente": 3145,
+    "nacional": 34409
+   },
+   "montevideo": {
+    "asamblea-popular": 9687,
+    "colorado": 138987,
+    "frente-amplio": 522205,
+    "independiente": 31238,
+    "nacional": 202210
+   },
+   "paysandu": {
+    "asamblea-popular": 286,
+    "colorado": 11677,
+    "frente-amplio": 37056,
+    "independiente": 1456,
+    "nacional": 28451
+   },
+   "rio_negro": {
+    "asamblea-popular": 96,
+    "colorado": 9447,
+    "frente-amplio": 15480,
+    "independiente": 612,
+    "nacional": 11604
+   },
+   "rivera": {
+    "asamblea-popular": 144,
+    "colorado": 20002,
+    "frente-amplio": 24974,
+    "independiente": 724,
+    "nacional": 25976
+   },
+   "rocha": {
+    "asamblea-popular": 281,
+    "colorado": 10305,
+    "frente-amplio": 22123,
+    "independiente": 879,
+    "nacional": 18067
+   },
+   "salto": {
+    "asamblea-popular": 216,
+    "colorado": 19445,
+    "frente-amplio": 39982,
+    "independiente": 1243,
+    "nacional": 23344
+   },
+   "san_jose": {
+    "asamblea-popular": 439,
+    "colorado": 11860,
+    "frente-amplio": 30783,
+    "independiente": 1378,
+    "nacional": 25305
+   },
+   "soriano": {
+    "asamblea-popular": 260,
+    "colorado": 13530,
+    "frente-amplio": 27595,
+    "independiente": 893,
+    "nacional": 19098
+   },
+   "tacuarembo": {
+    "asamblea-popular": 175,
+    "colorado": 11251,
+    "frente-amplio": 25312,
+    "independiente": 964,
+    "nacional": 28605
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 112,
+    "colorado": 5353,
+    "frente-amplio": 14111,
+    "independiente": 469,
+    "nacional": 16009
+   }
+  },
+  "nacionales-2014": {
+   "artigas": {
+    "asamblea-popular": 418,
+    "colorado": 9073,
+    "de-los-trabajadores": 24,
+    "ecologista-radical-intransigente": 70,
+    "frente-amplio": 21964,
+    "independiente": 628,
+    "nacional": 20881
+   },
+   "canelones": {
+    "asamblea-popular": 4133,
+    "colorado": 37669,
+    "de-los-trabajadores": 480,
+    "ecologista-radical-intransigente": 3802,
+    "frente-amplio": 176187,
+    "independiente": 10827,
+    "nacional": 99090
+   },
+   "cerro_largo": {
+    "asamblea-popular": 443,
+    "colorado": 7722,
+    "de-los-trabajadores": 79,
+    "frente-amplio": 29191,
+    "independiente": 884,
+    "nacional": 25002
+   },
+   "colonia": {
+    "asamblea-popular": 620,
+    "colorado": 12569,
+    "de-los-trabajadores": 78,
+    "ecologista-radical-intransigente": 444,
+    "frente-amplio": 39877,
+    "independiente": 2592,
+    "nacional": 35378
+   },
+   "durazno": {
+    "asamblea-popular": 432,
+    "colorado": 5627,
+    "de-los-trabajadores": 44,
+    "frente-amplio": 16614,
+    "independiente": 1016,
+    "nacional": 19979
+   },
+   "flores": {
+    "asamblea-popular": 133,
+    "colorado": 2902,
+    "de-los-trabajadores": 22,
+    "frente-amplio": 6903,
+    "independiente": 362,
+    "nacional": 9658
+   },
+   "florida": {
+    "asamblea-popular": 536,
+    "colorado": 8159,
+    "de-los-trabajadores": 96,
+    "frente-amplio": 20991,
+    "independiente": 1575,
+    "nacional": 19877
+   },
+   "lavalleja": {
+    "asamblea-popular": 273,
+    "colorado": 7877,
+    "de-los-trabajadores": 48,
+    "frente-amplio": 16431,
+    "independiente": 1195,
+    "nacional": 20184
+   },
+   "maldonado": {
+    "asamblea-popular": 955,
+    "colorado": 18890,
+    "de-los-trabajadores": 135,
+    "ecologista-radical-intransigente": 1566,
+    "frente-amplio": 46692,
+    "independiente": 3853,
+    "nacional": 42010
+   },
+   "montevideo": {
+    "asamblea-popular": 14198,
+    "colorado": 98658,
+    "de-los-trabajadores": 1496,
+    "ecologista-radical-intransigente": 11004,
+    "frente-amplio": 497184,
+    "independiente": 38311,
+    "nacional": 238834
+   },
+   "paysandu": {
+    "asamblea-popular": 689,
+    "colorado": 9209,
+    "de-los-trabajadores": 68,
+    "ecologista-radical-intransigente": 516,
+    "frente-amplio": 40860,
+    "independiente": 1541,
+    "nacional": 28838
+   },
+   "rio_negro": {
+    "asamblea-popular": 286,
+    "colorado": 6574,
+    "de-los-trabajadores": 48,
+    "frente-amplio": 17434,
+    "independiente": 809,
+    "nacional": 13848
+   },
+   "rivera": {
+    "asamblea-popular": 459,
+    "colorado": 20738,
+    "de-los-trabajadores": 150,
+    "frente-amplio": 27987,
+    "independiente": 1045,
+    "nacional": 24461
+   },
+   "rocha": {
+    "asamblea-popular": 829,
+    "colorado": 7958,
+    "de-los-trabajadores": 87,
+    "frente-amplio": 23403,
+    "independiente": 1460,
+    "nacional": 19001
+   },
+   "salto": {
+    "asamblea-popular": 412,
+    "colorado": 20614,
+    "de-los-trabajadores": 81,
+    "frente-amplio": 45409,
+    "independiente": 2113,
+    "nacional": 19659
+   },
+   "san_jose": {
+    "asamblea-popular": 680,
+    "colorado": 8707,
+    "de-los-trabajadores": 68,
+    "ecologista-radical-intransigente": 433,
+    "frente-amplio": 33665,
+    "independiente": 2011,
+    "nacional": 27291
+   },
+   "soriano": {
+    "asamblea-popular": 579,
+    "colorado": 9073,
+    "de-los-trabajadores": 122,
+    "frente-amplio": 30117,
+    "independiente": 1413,
+    "nacional": 22184
+   },
+   "tacuarembo": {
+    "asamblea-popular": 496,
+    "colorado": 10180,
+    "de-los-trabajadores": 60,
+    "frente-amplio": 27949,
+    "independiente": 1219,
+    "nacional": 28836
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 298,
+    "colorado": 3500,
+    "de-los-trabajadores": 32,
+    "frente-amplio": 15329,
+    "independiente": 525,
+    "nacional": 17590
+   }
+  },
+  "nacionales-2019": {
+   "artigas": {
+    "asamblea-popular": 152,
+    "cabildo-abierto": 10084,
+    "colorado": 4813,
+    "de-la-gente": 139,
+    "de-los-trabajadores": 15,
+    "digital": 54,
+    "ecologista-radical-intransigente": 185,
+    "frente-amplio": 15046,
+    "independiente": 151,
+    "nacional": 24224,
+    "verde-animalista": 137
+   },
+   "canelones": {
+    "asamblea-popular": 3139,
+    "cabildo-abierto": 35202,
+    "colorado": 35177,
+    "de-la-gente": 5347,
+    "de-los-trabajadores": 219,
+    "digital": 1093,
+    "ecologista-radical-intransigente": 6409,
+    "frente-amplio": 158221,
+    "independiente": 3601,
+    "nacional": 101417,
+    "verde-animalista": 3106
+   },
+   "cerro_largo": {
+    "asamblea-popular": 215,
+    "cabildo-abierto": 12232,
+    "colorado": 5257,
+    "de-la-gente": 401,
+    "de-los-trabajadores": 18,
+    "digital": 64,
+    "ecologista-radical-intransigente": 317,
+    "frente-amplio": 19895,
+    "independiente": 259,
+    "nacional": 26215,
+    "verde-animalista": 350
+   },
+   "colonia": {
+    "asamblea-popular": 482,
+    "cabildo-abierto": 7099,
+    "colorado": 15750,
+    "de-la-gente": 1104,
+    "de-los-trabajadores": 47,
+    "digital": 160,
+    "ecologista-radical-intransigente": 958,
+    "frente-amplio": 34068,
+    "independiente": 879,
+    "nacional": 32691,
+    "verde-animalista": 409
+   },
+   "durazno": {
+    "asamblea-popular": 307,
+    "cabildo-abierto": 8135,
+    "colorado": 5852,
+    "de-la-gente": 258,
+    "de-los-trabajadores": 21,
+    "digital": 243,
+    "ecologista-radical-intransigente": 275,
+    "frente-amplio": 13087,
+    "independiente": 325,
+    "nacional": 16577,
+    "verde-animalista": 132
+   },
+   "flores": {
+    "asamblea-popular": 70,
+    "cabildo-abierto": 2874,
+    "colorado": 4055,
+    "de-la-gente": 204,
+    "de-los-trabajadores": 7,
+    "digital": 39,
+    "ecologista-radical-intransigente": 134,
+    "frente-amplio": 5308,
+    "independiente": 116,
+    "nacional": 7357,
+    "verde-animalista": 71
+   },
+   "florida": {
+    "asamblea-popular": 266,
+    "cabildo-abierto": 5611,
+    "colorado": 7919,
+    "de-la-gente": 454,
+    "de-los-trabajadores": 29,
+    "digital": 89,
+    "ecologista-radical-intransigente": 359,
+    "frente-amplio": 17267,
+    "independiente": 405,
+    "nacional": 18809,
+    "verde-animalista": 546
+   },
+   "lavalleja": {
+    "asamblea-popular": 158,
+    "cabildo-abierto": 7024,
+    "colorado": 8198,
+    "de-la-gente": 325,
+    "de-los-trabajadores": 21,
+    "digital": 83,
+    "ecologista-radical-intransigente": 491,
+    "frente-amplio": 11856,
+    "independiente": 377,
+    "nacional": 17608,
+    "verde-animalista": 216
+   },
+   "maldonado": {
+    "asamblea-popular": 737,
+    "cabildo-abierto": 15751,
+    "colorado": 15281,
+    "de-la-gente": 1229,
+    "de-los-trabajadores": 61,
+    "digital": 413,
+    "ecologista-radical-intransigente": 2782,
+    "frente-amplio": 37496,
+    "independiente": 1437,
+    "nacional": 47339,
+    "verde-animalista": 1437
+   },
+   "montevideo": {
+    "asamblea-popular": 10888,
+    "cabildo-abierto": 76410,
+    "colorado": 98559,
+    "de-la-gente": 11715,
+    "de-los-trabajadores": 720,
+    "digital": 3079,
+    "ecologista-radical-intransigente": 15978,
+    "frente-amplio": 438839,
+    "independiente": 12415,
+    "nacional": 214675,
+    "verde-animalista": 10081
+   },
+   "paysandu": {
+    "asamblea-popular": 677,
+    "cabildo-abierto": 6919,
+    "colorado": 11378,
+    "de-la-gente": 701,
+    "de-los-trabajadores": 32,
+    "digital": 158,
+    "ecologista-radical-intransigente": 1154,
+    "frente-amplio": 32698,
+    "independiente": 509,
+    "nacional": 28971,
+    "verde-animalista": 442
+   },
+   "rio_negro": {
+    "asamblea-popular": 163,
+    "cabildo-abierto": 4604,
+    "colorado": 6816,
+    "de-la-gente": 224,
+    "digital": 89,
+    "ecologista-radical-intransigente": 325,
+    "frente-amplio": 14263,
+    "independiente": 286,
+    "nacional": 13546,
+    "verde-animalista": 187
+   },
+   "rivera": {
+    "asamblea-popular": 318,
+    "cabildo-abierto": 18948,
+    "colorado": 21256,
+    "de-la-gente": 231,
+    "de-los-trabajadores": 52,
+    "digital": 86,
+    "ecologista-radical-intransigente": 181,
+    "frente-amplio": 15274,
+    "independiente": 261,
+    "nacional": 20419,
+    "verde-animalista": 261
+   },
+   "rocha": {
+    "asamblea-popular": 502,
+    "cabildo-abierto": 10553,
+    "colorado": 5788,
+    "de-la-gente": 348,
+    "de-los-trabajadores": 38,
+    "digital": 85,
+    "ecologista-radical-intransigente": 919,
+    "frente-amplio": 18903,
+    "independiente": 310,
+    "nacional": 17317,
+    "verde-animalista": 430
+   },
+   "salto": {
+    "asamblea-popular": 276,
+    "cabildo-abierto": 11474,
+    "colorado": 22001,
+    "de-la-gente": 1080,
+    "de-los-trabajadores": 29,
+    "digital": 171,
+    "ecologista-radical-intransigente": 506,
+    "frente-amplio": 33720,
+    "independiente": 561,
+    "nacional": 21681,
+    "verde-animalista": 271
+   },
+   "san_jose": {
+    "asamblea-popular": 520,
+    "cabildo-abierto": 8022,
+    "colorado": 8140,
+    "de-la-gente": 792,
+    "de-los-trabajadores": 42,
+    "digital": 161,
+    "ecologista-radical-intransigente": 897,
+    "frente-amplio": 29257,
+    "independiente": 748,
+    "nacional": 26360,
+    "verde-animalista": 412
+   },
+   "soriano": {
+    "asamblea-popular": 381,
+    "cabildo-abierto": 7620,
+    "colorado": 10454,
+    "de-la-gente": 476,
+    "digital": 141,
+    "ecologista-radical-intransigente": 877,
+    "frente-amplio": 23386,
+    "independiente": 310,
+    "nacional": 20951,
+    "verde-animalista": 287
+   },
+   "tacuarembo": {
+    "asamblea-popular": 313,
+    "cabildo-abierto": 12252,
+    "colorado": 10198,
+    "de-la-gente": 969,
+    "de-los-trabajadores": 15,
+    "digital": 80,
+    "ecologista-radical-intransigente": 516,
+    "frente-amplio": 20239,
+    "independiente": 487,
+    "nacional": 25221,
+    "verde-animalista": 364
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 164,
+    "cabildo-abierto": 7922,
+    "colorado": 3285,
+    "de-la-gente": 316,
+    "de-los-trabajadores": 21,
+    "digital": 75,
+    "ecologista-radical-intransigente": 198,
+    "frente-amplio": 10553,
+    "independiente": 143,
+    "nacional": 15074,
+    "verde-animalista": 253
+   }
+  },
+  "nacionales-2024": {
+   "artigas": {
+    "asamblea-popular": 80,
+    "avanzar-republicano": 26,
+    "cabildo-abierto": 3226,
+    "colorado": 9768,
+    "constitucional-ambientalista": 98,
+    "ecologista-radical-intransigente": 19,
+    "frente-amplio": 17630,
+    "identidad-soberana": 804,
+    "independiente": 275,
+    "nacional": 21615,
+    "por-los-cambios-necesarios-pcn": 144
+   },
+   "canelones": {
+    "asamblea-popular": 1717,
+    "avanzar-republicano": 242,
+    "cabildo-abierto": 7874,
+    "colorado": 55981,
+    "constitucional-ambientalista": 1790,
+    "ecologista-radical-intransigente": 1810,
+    "frente-amplio": 190715,
+    "identidad-soberana": 10502,
+    "independiente": 4756,
+    "nacional": 90464,
+    "por-los-cambios-necesarios-pcn": 319
+   },
+   "cerro_largo": {
+    "asamblea-popular": 42,
+    "avanzar-republicano": 19,
+    "cabildo-abierto": 2094,
+    "colorado": 8357,
+    "constitucional-ambientalista": 279,
+    "ecologista-radical-intransigente": 121,
+    "frente-amplio": 21875,
+    "identidad-soberana": 1417,
+    "independiente": 445,
+    "nacional": 29645,
+    "por-los-cambios-necesarios-pcn": 214
+   },
+   "colonia": {
+    "asamblea-popular": 243,
+    "avanzar-republicano": 368,
+    "cabildo-abierto": 1455,
+    "colorado": 16195,
+    "constitucional-ambientalista": 335,
+    "ecologista-radical-intransigente": 302,
+    "frente-amplio": 37157,
+    "identidad-soberana": 2072,
+    "independiente": 1296,
+    "nacional": 33339,
+    "por-los-cambios-necesarios-pcn": 147
+   },
+   "durazno": {
+    "asamblea-popular": 153,
+    "avanzar-republicano": 28,
+    "cabildo-abierto": 1076,
+    "colorado": 9553,
+    "constitucional-ambientalista": 137,
+    "ecologista-radical-intransigente": 123,
+    "frente-amplio": 16353,
+    "identidad-soberana": 976,
+    "independiente": 421,
+    "nacional": 15774,
+    "por-los-cambios-necesarios-pcn": 132
+   },
+   "flores": {
+    "asamblea-popular": 35,
+    "avanzar-republicano": 16,
+    "cabildo-abierto": 311,
+    "colorado": 4303,
+    "constitucional-ambientalista": 36,
+    "ecologista-radical-intransigente": 49,
+    "frente-amplio": 5643,
+    "identidad-soberana": 353,
+    "independiente": 190,
+    "nacional": 8843,
+    "por-los-cambios-necesarios-pcn": 69
+   },
+   "florida": {
+    "asamblea-popular": 125,
+    "avanzar-republicano": 16,
+    "cabildo-abierto": 731,
+    "colorado": 9427,
+    "constitucional-ambientalista": 195,
+    "ecologista-radical-intransigente": 204,
+    "frente-amplio": 19782,
+    "identidad-soberana": 1272,
+    "independiente": 650,
+    "nacional": 18265,
+    "por-los-cambios-necesarios-pcn": 135
+   },
+   "lavalleja": {
+    "asamblea-popular": 113,
+    "avanzar-republicano": 114,
+    "cabildo-abierto": 1072,
+    "colorado": 11127,
+    "constitucional-ambientalista": 211,
+    "ecologista-radical-intransigente": 168,
+    "frente-amplio": 14245,
+    "identidad-soberana": 1259,
+    "independiente": 468,
+    "nacional": 14958,
+    "por-los-cambios-necesarios-pcn": 56
+   },
+   "maldonado": {
+    "asamblea-popular": 471,
+    "avanzar-republicano": 93,
+    "cabildo-abierto": 3108,
+    "colorado": 23559,
+    "constitucional-ambientalista": 809,
+    "ecologista-radical-intransigente": 816,
+    "frente-amplio": 45719,
+    "identidad-soberana": 4687,
+    "independiente": 2175,
+    "nacional": 49038,
+    "por-los-cambios-necesarios-pcn": 122
+   },
+   "montevideo": {
+    "asamblea-popular": 5367,
+    "avanzar-republicano": 667,
+    "cabildo-abierto": 21467,
+    "colorado": 119383,
+    "constitucional-ambientalista": 5609,
+    "ecologista-radical-intransigente": 3533,
+    "frente-amplio": 470466,
+    "identidad-soberana": 27360,
+    "independiente": 26392,
+    "nacional": 186127,
+    "por-los-cambios-necesarios-pcn": 744
+   },
+   "paysandu": {
+    "asamblea-popular": 407,
+    "avanzar-republicano": 41,
+    "cabildo-abierto": 1408,
+    "colorado": 12386,
+    "constitucional-ambientalista": 455,
+    "ecologista-radical-intransigente": 339,
+    "frente-amplio": 34641,
+    "identidad-soberana": 2234,
+    "independiente": 477,
+    "nacional": 30512,
+    "por-los-cambios-necesarios-pcn": 162
+   },
+   "rio_negro": {
+    "asamblea-popular": 77,
+    "avanzar-republicano": 26,
+    "cabildo-abierto": 1052,
+    "colorado": 8446,
+    "constitucional-ambientalista": 131,
+    "ecologista-radical-intransigente": 56,
+    "frente-amplio": 17346,
+    "identidad-soberana": 1090,
+    "independiente": 270,
+    "nacional": 11333,
+    "por-los-cambios-necesarios-pcn": 51
+   },
+   "rivera": {
+    "asamblea-popular": 170,
+    "avanzar-republicano": 22,
+    "cabildo-abierto": 4556,
+    "colorado": 27524,
+    "constitucional-ambientalista": 200,
+    "ecologista-radical-intransigente": 159,
+    "frente-amplio": 20572,
+    "identidad-soberana": 1537,
+    "independiente": 453,
+    "nacional": 20298,
+    "por-los-cambios-necesarios-pcn": 114
+   },
+   "rocha": {
+    "asamblea-popular": 269,
+    "avanzar-republicano": 18,
+    "cabildo-abierto": 1244,
+    "colorado": 10150,
+    "constitucional-ambientalista": 299,
+    "ecologista-radical-intransigente": 215,
+    "frente-amplio": 23232,
+    "identidad-soberana": 1915,
+    "independiente": 429,
+    "nacional": 17995,
+    "por-los-cambios-necesarios-pcn": 161
+   },
+   "salto": {
+    "asamblea-popular": 136,
+    "avanzar-republicano": 53,
+    "cabildo-abierto": 3966,
+    "colorado": 19042,
+    "constitucional-ambientalista": 370,
+    "ecologista-radical-intransigente": 231,
+    "frente-amplio": 39893,
+    "identidad-soberana": 1859,
+    "independiente": 818,
+    "nacional": 24785,
+    "por-los-cambios-necesarios-pcn": 177
+   },
+   "san_jose": {
+    "asamblea-popular": 297,
+    "avanzar-republicano": 53,
+    "cabildo-abierto": 1426,
+    "colorado": 12782,
+    "constitucional-ambientalista": 298,
+    "ecologista-radical-intransigente": 379,
+    "frente-amplio": 33841,
+    "identidad-soberana": 1745,
+    "independiente": 847,
+    "nacional": 23440,
+    "por-los-cambios-necesarios-pcn": 109
+   },
+   "soriano": {
+    "asamblea-popular": 164,
+    "avanzar-republicano": 52,
+    "cabildo-abierto": 1506,
+    "colorado": 11656,
+    "constitucional-ambientalista": 190,
+    "ecologista-radical-intransigente": 496,
+    "frente-amplio": 25738,
+    "identidad-soberana": 2001,
+    "independiente": 459,
+    "nacional": 21231,
+    "por-los-cambios-necesarios-pcn": 100
+   },
+   "tacuarembo": {
+    "asamblea-popular": 172,
+    "avanzar-republicano": 35,
+    "cabildo-abierto": 2158,
+    "colorado": 17165,
+    "constitucional-ambientalista": 263,
+    "ecologista-radical-intransigente": 167,
+    "frente-amplio": 24500,
+    "identidad-soberana": 1615,
+    "independiente": 599,
+    "nacional": 22134,
+    "por-los-cambios-necesarios-pcn": 166
+   },
+   "treinta_y_tres": {
+    "asamblea-popular": 64,
+    "avanzar-republicano": 20,
+    "cabildo-abierto": 819,
+    "colorado": 5788,
+    "constitucional-ambientalista": 160,
+    "ecologista-radical-intransigente": 94,
+    "frente-amplio": 12478,
+    "identidad-soberana": 1098,
+    "independiente": 198,
+    "nacional": 15630,
+    "por-los-cambios-necesarios-pcn": 61
+   }
+  },
+  "referendum-luc-2022": {
+   "artigas": {
+    "no": 34232,
+    "si": 16556
+   },
+   "canelones": {
+    "no": 153621,
+    "si": 180280
+   },
+   "cerro_largo": {
+    "no": 37255,
+    "si": 23423
+   },
+   "colonia": {
+    "no": 49162,
+    "si": 38872
+   },
+   "durazno": {
+    "no": 24599,
+    "si": 17522
+   },
+   "flores": {
+    "no": 12183,
+    "si": 6732
+   },
+   "florida": {
+    "no": 27168,
+    "si": 21359
+   },
+   "lavalleja": {
+    "no": 27359,
+    "si": 15237
+   },
+   "maldonado": {
+    "no": 69161,
+    "si": 47945
+   },
+   "montevideo": {
+    "no": 358775,
+    "si": 468268
+   },
+   "paysandu": {
+    "no": 37975,
+    "si": 40391
+   },
+   "rio_negro": {
+    "no": 20257,
+    "si": 17237
+   },
+   "rivera": {
+    "no": 53712,
+    "si": 18521
+   },
+   "rocha": {
+    "no": 28301,
+    "si": 22498
+   },
+   "salto": {
+    "no": 44790,
+    "si": 41633
+   },
+   "san_jose": {
+    "no": 37658,
+    "si": 33466
+   },
+   "soriano": {
+    "no": 31958,
+    "si": 28931
+   },
+   "tacuarembo": {
+    "no": 39464,
+    "si": 25514
+   },
+   "treinta_y_tres": {
+    "no": 20730,
+    "si": 14040
+   }
+  }
+ },
+ "nombres": {
+  "departamentales-2010": {
+   "asamblea-popular": "Asamblea Popular",
+   "colorado": "Partido Colorado",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional"
+  },
+  "departamentales-2015": {
+   "asamblea-popular": "Asamblea Popular",
+   "colorado": "Partido Colorado",
+   "concertacion": "Partido de la Concertación",
+   "ecologista-radical-intransigente": "Partido Ecologista Radical Intransigente",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional",
+   "trabajadores": "Partido de los Trabajadores"
+  },
+  "departamentales-2020": {
+   "asamblea-popular": "Partido Asamblea Popular",
+   "cabildo-abierto": "Partido Cabildo Abierto",
+   "colorado": "Partido Colorado",
+   "ecologista-radical-intransigente": "Partido Ecologista Radical Intransigente",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional",
+   "verde-animalista": "Partido Verde Animalista"
+  },
+  "departamentales-2025": {
+   "asamblea-popular": "PARTIDO ASAMBLEA POPULAR",
+   "cabildo-abierto": "PARTIDO CABILDO ABIERTO",
+   "coalicion-republicana": "PARTIDO COALICIÓN REPUBLICANA",
+   "colorado": "PARTIDO COLORADO",
+   "ecologista-radical-intransigente": "PARTIDO ECOLOGISTA RADICAL INTRANSIGENTE",
+   "frente-amplio": "FRENTE AMPLIO",
+   "nacional": "PARTIDO NACIONAL"
+  },
+  "internas-2014": {
+   "asamblea-popular": "Asamblea Popular",
+   "colorado": "Partido Colorado",
+   "de-la-concertacion": "Partido de la Concertación",
+   "de-los-trabajadores": "Partido de los Trabajadores",
+   "ecologista-radical-intransigente": "Partido Ecologista Radical Intransigente",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional",
+   "unidos": "Unidos",
+   "union-para-el-cambio": "Unión para el Cambio"
+  },
+  "internas-2019": {
+   "abriendo-caminos": "Abriendo Caminos",
+   "asamblea-popular": "Asamblea Popular",
+   "cabildo-abierto": "Cabildo Abierto",
+   "colorado": "Partido Colorado",
+   "de-la-concertacion": "Partido de la Concertación",
+   "de-la-gente": "Partido de la Gente",
+   "de-los-trabajadores": "Partido de los Trabajadores",
+   "democratico-unido-pdu": "Partido Democrático Unido - PDU",
+   "digital": "Partido Digital",
+   "ecologista-radical-intransigente": "Partido Ecologista Radical Intransigente",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Nacional",
+   "orden-republicano": "Partido Orden Republicano",
+   "verde-animalista": "Partido Verde Animalista"
+  },
+  "internas-2024": {
+   "asamblea-popular": "ASAMBLEA POPULAR",
+   "avanzar-republicano": "PARTIDO AVANZAR REPUBLICANO",
+   "basta-ya": "PARTIDO BASTA YA",
+   "cabildo-abierto": "CABILDO ABIERTO",
+   "coalicion-republicana": "PARTIDO COALICIÓN REPUBLICANA",
+   "colorado": "PARTIDO COLORADO",
+   "constitucional-ambientalista": "PARTIDO CONSTITUCIONAL AMBIENTALISTA",
+   "de-la-armonia": "PARTIDO DE LA ARMONÍA",
+   "devolucion": "PARTIDO DEVOLUCIÓN",
+   "ecologista-radical-intransigente": "PARTIDO ECOLOGISTA RADICAL INTRANSIGENTE",
+   "frente-amplio": "FRENTE AMPLIO",
+   "identidad-soberana": "PARTIDO IDENTIDAD SOBERANA",
+   "independiente": "PARTIDO INDEPENDIENTE",
+   "libertario": "PARTIDO LIBERTARIO",
+   "nacional": "PARTIDO NACIONAL",
+   "patria-alternativa": "PATRIA ALTERNATIVA",
+   "por-los-cambios-necesarios-pcn": "POR LOS CAMBIOS NECESARIOS (PCN)",
+   "verde-animalista": "PARTIDO VERDE ANIMALISTA"
+  },
+  "nacionales-2009": {
+   "asamblea-popular": "Asamblea Popular",
+   "colorado": "Partido Colorado",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional"
+  },
+  "nacionales-2014": {
+   "asamblea-popular": "Partido Asamblea Popular",
+   "colorado": "Partido Colorado",
+   "de-los-trabajadores": "Partido de los Trabajadores",
+   "ecologista-radical-intransigente": "Partido Ecologista Radical Intransigente",
+   "frente-amplio": "Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional"
+  },
+  "nacionales-2019": {
+   "asamblea-popular": "Partido Asamblea Popular",
+   "cabildo-abierto": "Partido Cabildo Abierto",
+   "colorado": "Partido Colorado",
+   "de-la-gente": "Partido de la Gente",
+   "de-los-trabajadores": "Partido de los Trabajadores",
+   "digital": "Partido Digital",
+   "ecologista-radical-intransigente": "Partido Ecologista Radical Intransigente",
+   "frente-amplio": "Partido Frente Amplio",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional",
+   "verde-animalista": "Partido Verde Animalista"
+  },
+  "nacionales-2024": {
+   "asamblea-popular": "Partido Asamblea Popular",
+   "avanzar-republicano": "Partido Avanzar Republicano",
+   "cabildo-abierto": "Partido Cabildo Abierto",
+   "colorado": "Partido Colorado",
+   "constitucional-ambientalista": "Partido Constitucional Ambientalista",
+   "ecologista-radical-intransigente": "Partido Ecologista Radical Intransigente",
+   "frente-amplio": "Partido Frente Amplio",
+   "identidad-soberana": "Partido Identidad Soberana",
+   "independiente": "Partido Independiente",
+   "nacional": "Partido Nacional",
+   "por-los-cambios-necesarios-pcn": "Partido Por Los Cambios Necesarios (PCN)"
+  }
+ }
+}
